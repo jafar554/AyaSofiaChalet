@@ -1,6 +1,7 @@
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Phone, MessageCircle, Mail } from "lucide-react";
+import { SiInstagram, SiFacebook } from "react-icons/si";
 
 export function Contact() {
   return (
@@ -70,7 +71,7 @@ export function Contact() {
           </Card>
         </div>
 
-        <Card className="p-8 bg-muted/30 max-w-2xl mx-auto">
+        <Card className="p-8 bg-muted/30 max-w-2xl mx-auto mb-8">
           <div className="flex flex-col items-center gap-4">
             <div className="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center">
               <Mail className="h-7 w-7 text-primary" />
@@ -83,6 +84,32 @@ export function Contact() {
             </div>
           </div>
         </Card>
+
+        <div className="flex flex-col items-center gap-4">
+          <p className="text-muted-foreground font-medium">تابعونا على</p>
+          <div className="flex items-center gap-4">
+            <a
+              href="https://www.instagram.com/aya.sofia.chalet/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 px-6 py-3 rounded-lg bg-primary/10 hover-elevate active-elevate-2 transition-all duration-300"
+              data-testid="link-instagram"
+            >
+              <SiInstagram className="h-6 w-6 text-primary" />
+              <span className="font-medium">Instagram</span>
+            </a>
+            <a
+              href="https://www.facebook.com/AyaSofiaChalet"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 px-6 py-3 rounded-lg bg-primary/10 hover-elevate active-elevate-2 transition-all duration-300"
+              data-testid="link-facebook"
+            >
+              <SiFacebook className="h-6 w-6 text-primary" />
+              <span className="font-medium">Facebook</span>
+            </a>
+          </div>
+        </div>
       </div>
     </section>
   );
