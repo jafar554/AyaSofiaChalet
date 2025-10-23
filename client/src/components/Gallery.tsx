@@ -9,13 +9,13 @@ import exteriorImage from "@assets/generated_images/Chalet_winter_exterior_wide_
 import diningImage from "@assets/generated_images/Dining_room_sunset_ambiance_f406fa01.png";
 
 const galleryImages = [
-  { src: livingRoomImage, alt: "Cozy living room with stone fireplace" },
-  { src: bedroomImage, alt: "Master bedroom with mountain views" },
-  { src: kitchenImage, alt: "Gourmet kitchen with modern appliances" },
-  { src: deckImage, alt: "Outdoor deck with hot tub" },
-  { src: bathroomImage, alt: "Spa bathroom with mountain views" },
-  { src: exteriorImage, alt: "Chalet exterior in winter" },
-  { src: diningImage, alt: "Elegant dining room at sunset" },
+  { src: livingRoomImage, alt: "غرفة المعيشة المريحة" },
+  { src: bedroomImage, alt: "غرفة النوم الرئيسية" },
+  { src: kitchenImage, alt: "المطبخ المجهز" },
+  { src: deckImage, alt: "المسبح الخارجي" },
+  { src: bathroomImage, alt: "دورة المياه الفاخرة" },
+  { src: exteriorImage, alt: "الواجهة الخارجية للشاليه" },
+  { src: diningImage, alt: "منطقة الطعام" },
 ];
 
 export function Gallery() {
@@ -32,7 +32,7 @@ export function Gallery() {
       <section id="gallery" className="py-16 md:py-24 lg:py-32 px-6">
         <div className="max-w-7xl mx-auto">
           <h2 className="font-serif text-4xl md:text-5xl text-center mb-12 md:mb-16">
-            Gallery
+            معرض الصور
           </h2>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">

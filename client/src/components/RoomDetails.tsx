@@ -1,45 +1,41 @@
 import { Card } from "@/components/ui/card";
-import { Users, BedDouble, Bath, Maximize } from "lucide-react";
+import { Users, BedDouble, Bath, Home } from "lucide-react";
 
 const details = [
   {
     icon: Users,
-    label: "Capacity",
-    value: "8-10 Guests"
+    label: "الطاقة الاستيعابية",
+    value: "15 شخص"
   },
   {
     icon: BedDouble,
-    label: "Bedrooms",
-    value: "4 Bedrooms"
+    label: "عدد الغرف",
+    value: "3 غرف نوم"
   },
   {
     icon: Bath,
-    label: "Bathrooms",
-    value: "3.5 Bathrooms"
+    label: "دورات المياه",
+    value: "2 حمام"
   },
   {
-    icon: Maximize,
-    label: "Size",
-    value: "3,500 sq ft"
+    icon: Home,
+    label: "شاليهين متلاصقين",
+    value: "حسب الطلب"
   }
 ];
 
 const rooms = [
   {
-    name: "Master Suite",
-    description: "King bed, en-suite bathroom with soaking tub, private balcony with mountain views"
+    name: "الغرفة الأولى",
+    description: "تحتوي على سريرين مفردين"
   },
   {
-    name: "Second Bedroom",
-    description: "Queen bed, en-suite bathroom, large windows overlooking the forest"
+    name: "الغرفة الثانية",
+    description: "تحتوي على سريرين مفردين"
   },
   {
-    name: "Third Bedroom",
-    description: "Two twin beds (can be converted to king), shared bathroom access"
-  },
-  {
-    name: "Fourth Bedroom",
-    description: "Queen bed, shared bathroom, cozy reading nook"
+    name: "الغرفة الثالثة",
+    description: "تحتوي على سرير مزدوج"
   }
 ];
 
@@ -48,7 +44,7 @@ export function RoomDetails() {
     <section className="py-16 md:py-24 lg:py-32 px-6">
       <div className="max-w-7xl mx-auto">
         <h2 className="font-serif text-4xl md:text-5xl text-center mb-12 md:mb-16">
-          Accommodations
+          تفاصيل الإقامة
         </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
@@ -76,11 +72,11 @@ export function RoomDetails() {
           })}
         </div>
 
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-4xl mx-auto mb-12">
           <h3 className="font-serif text-2xl md:text-3xl mb-8 text-center">
-            Room Configuration
+            توزيع الغرف
           </h3>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
             {rooms.map((room, index) => (
               <Card
                 key={index}
@@ -97,6 +93,15 @@ export function RoomDetails() {
             ))}
           </div>
         </div>
+
+        <Card className="p-8 bg-primary/5 border-primary/20">
+          <h3 className="font-serif text-2xl mb-4 text-center">
+            خيار الشاليهين المتلاصقين
+          </h3>
+          <p className="text-muted-foreground leading-relaxed text-center max-w-3xl mx-auto">
+            في حال كانت الأعداد كبيرة أو كنت ترغب في فصل مكان للرجال وآخر للنساء، يمكن فتح الشاليه الثاني على الأول. كلا الشاليهين متلاصقين ببعض وبنفس التفاصيل والمرافق بالضبط. الحجز متاح حسب الرغبة.
+          </p>
+        </Card>
       </div>
     </section>
   );

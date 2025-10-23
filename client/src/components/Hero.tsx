@@ -13,14 +13,14 @@ export function Hero() {
         className="absolute inset-0 bg-cover bg-center"
         style={{ backgroundImage: `url(${heroImage})` }}
       />
-      <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/40 to-black/60" />
+      <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/50 to-black/70" />
       
       <div className="relative z-10 text-center px-6 max-w-5xl mx-auto">
-        <h1 className="font-serif text-6xl md:text-7xl lg:text-8xl text-white mb-6 tracking-tight">
-          Aya Sofia Chalet
+        <h1 className="font-serif text-6xl md:text-7xl lg:text-8xl text-primary mb-6 tracking-tight">
+          شاليه آية صوفيا
         </h1>
-        <p className="text-xl md:text-2xl text-white/90 font-light leading-relaxed max-w-2xl mx-auto">
-          A Luxurious Mountain Retreat Where Elegance Meets Alpine Serenity
+        <p className="text-xl md:text-2xl text-white/95 font-light leading-relaxed max-w-2xl mx-auto">
+          المكان المثالي للعائلات والجمعات الهادئة
         </p>
       </div>
 
@@ -28,7 +28,7 @@ export function Hero() {
         onClick={scrollToContent}
         className="absolute bottom-12 left-1/2 -translate-x-1/2 text-white/80 hover:text-white transition-colors animate-bounce"
         data-testid="button-scroll-down"
-        aria-label="Scroll to content"
+        aria-label="انتقل للمحتوى"
       >
         <ChevronDown className="h-10 w-10" />
       </button>
