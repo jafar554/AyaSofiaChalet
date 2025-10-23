@@ -1,58 +1,88 @@
 import { Card } from "@/components/ui/card";
-import { Phone, MessageCircle } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Phone, MessageCircle, Mail } from "lucide-react";
 
 export function Contact() {
   return (
-    <section className="py-16 md:py-24 lg:py-32 px-6 bg-muted/30">
+    <section id="contact" className="py-16 md:py-24 lg:py-32 px-6 bg-gradient-to-b from-background to-primary/5">
       <div className="max-w-4xl mx-auto text-center">
-        <h2 className="font-serif text-4xl md:text-5xl mb-6">
-          احجز الآن
-        </h2>
-        <p className="text-muted-foreground text-lg mb-12 max-w-2xl mx-auto leading-relaxed">
-          للحجز أو الاستفسار عن التوافر، تواصل معنا عبر الهاتف أو واتساب
-        </p>
+        <div className="mb-12">
+          <h2 className="font-serif text-4xl md:text-5xl mb-4">
+            احجز الآن
+          </h2>
+          <p className="text-muted-foreground text-lg max-w-2xl mx-auto leading-relaxed">
+            للحجز أو الاستفسار عن التوافر، تواصل معنا مباشرة عبر الهاتف أو واتساب
+          </p>
+        </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-2xl mx-auto">
-          <Card className="p-8 hover-elevate" data-testid="contact-phone">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-2xl mx-auto mb-12">
+          <Card className="p-8 hover-elevate transition-all duration-300 border-primary/20" data-testid="contact-phone">
             <div className="flex justify-center mb-4">
               <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center">
                 <Phone className="h-8 w-8 text-primary" />
               </div>
             </div>
-            <h3 className="font-semibold text-lg mb-3">اتصل بنا</h3>
+            <h3 className="font-semibold text-lg mb-4">اتصل بنا مباشرة</h3>
             <a
               href="tel:+962785161730"
-              className="text-2xl font-bold text-primary hover:text-primary/80 transition-colors direction-ltr inline-block"
-              dir="ltr"
+              className="block mb-4"
             >
-              +962 78 516 1730
+              <Button
+                size="lg"
+                className="w-full text-lg"
+                data-testid="button-call"
+              >
+                <Phone className="h-5 w-5 ml-2" />
+                <span dir="ltr">+962 78 516 1730</span>
+              </Button>
             </a>
+            <p className="text-sm text-muted-foreground">
+              متاحون للرد على مكالماتك
+            </p>
           </Card>
 
-          <Card className="p-8 hover-elevate" data-testid="contact-whatsapp">
+          <Card className="p-8 hover-elevate transition-all duration-300 border-primary/20" data-testid="contact-whatsapp">
             <div className="flex justify-center mb-4">
               <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center">
                 <MessageCircle className="h-8 w-8 text-primary" />
               </div>
             </div>
-            <h3 className="font-semibold text-lg mb-3">واتساب</h3>
+            <h3 className="font-semibold text-lg mb-4">راسلنا على واتساب</h3>
             <a
-              href="https://wa.me/962785161730"
+              href="https://wa.me/962785161730?text=مرحباً، أود الاستفسار عن حجز شاليه آية صوفيا"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-2xl font-bold text-primary hover:text-primary/80 transition-colors direction-ltr inline-block"
-              dir="ltr"
+              className="block mb-4"
             >
-              +962 78 516 1730
+              <Button
+                size="lg"
+                variant="outline"
+                className="w-full text-lg border-primary/30"
+                data-testid="button-whatsapp"
+              >
+                <MessageCircle className="h-5 w-5 ml-2" />
+                <span dir="ltr">+962 78 516 1730</span>
+              </Button>
             </a>
+            <p className="text-sm text-muted-foreground">
+              التواصل السريع والمباشر
+            </p>
           </Card>
         </div>
 
-        <div className="mt-12">
-          <p className="text-sm text-muted-foreground">
-            نحن متواجدون للرد على استفساراتكم وحجوزاتكم في أي وقت
-          </p>
-        </div>
+        <Card className="p-8 bg-muted/30 max-w-2xl mx-auto">
+          <div className="flex flex-col items-center gap-4">
+            <div className="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center">
+              <Mail className="h-7 w-7 text-primary" />
+            </div>
+            <div>
+              <h3 className="font-semibold text-lg mb-2">نحن في خدمتكم</h3>
+              <p className="text-muted-foreground">
+                نرحب بجميع استفساراتكم وحجوزاتكم في أي وقت. فريقنا جاهز لمساعدتكم في اختيار الوقت المناسب لزيارتكم.
+              </p>
+            </div>
+          </div>
+        </Card>
       </div>
     </section>
   );
