@@ -96,7 +96,7 @@ export function Contact() {
               data-testid="link-instagram"
             >
               <SiInstagram className="h-6 w-6 text-primary" />
-              <span className="font-medium">Instagram</span>
+              <span className="font-medium">إنستغرام</span>
             </a>
             <a
               href="https://www.facebook.com/AyaSofiaChalet"
@@ -106,7 +106,7 @@ export function Contact() {
               data-testid="link-facebook"
             >
               <SiFacebook className="h-6 w-6 text-primary" />
-              <span className="font-medium">Facebook</span>
+              <span className="font-medium">فيسبوك</span>
             </a>
           </div>
         </div>

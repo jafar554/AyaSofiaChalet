@@ -1,8 +1,22 @@
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
+import { Badge } from "@/components/ui/badge";
 import { Calendar, Clock, Phone, Info } from "lucide-react";
 
-const pricing = [
+type PricingOption = {
+  duration: string;
+  price: string;
+  oldPrice?: string;
+  icon: typeof Clock;
+  note?: string;
+};
+
+const pricing: Array<{
+  period: string;
+  days: string;
+  highlight: boolean;
+  options: PricingOption[];
+}> = [
   {
     period: "نهاية الأسبوع",
     days: "خميس - جمعة - سبت",
@@ -11,11 +25,14 @@ const pricing = [
       {
         duration: "يوم كامل (24 ساعة)",
         price: "99",
-        icon: Clock
+        oldPrice: "150",
+        icon: Clock,
+        note: "الأكثر طلباً"
       },
       {
         duration: "نصف يوم (12 ساعة)",
         price: "65",
+        oldPrice: "150",
         icon: Clock
       }
     ]
@@ -28,11 +45,13 @@ const pricing = [
       {
         duration: "يوم كامل (24 ساعة)",
         price: "65",
+        oldPrice: "100",
         icon: Clock
       },
       {
         duration: "نصف يوم (12 ساعة)",
         price: "50",
+        oldPrice: "100",
         icon: Clock
       }
     ]
@@ -49,9 +68,7 @@ export function Pricing() {
     <section id="pricing" className="py-16 md:py-24 lg:py-32 px-6 bg-gradient-to-b from-muted/30 to-background">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-12 md:mb-16">
-          <h2 className="font-serif text-4xl md:text-5xl mb-4">
-            الأسعار
-          </h2>
+          <h2 className="font-serif text-4xl md:text-5xl mb-4">الأسعار</h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
             أسعار تنافسية ومرونة في الحجز لتناسب جميع المناسبات
           </p>
@@ -87,10 +104,20 @@ export function Pricing() {
                     <div className="flex items-center gap-3">
                       <Clock className="h-5 w-5 text-primary flex-shrink-0" />
                       <span className="font-medium">{option.duration}</span>
+                      {option.note && (
+                        <Badge className="mr-2" variant="secondary">{option.note}</Badge>
+                      )}
                     </div>
-                    <div className="flex items-baseline gap-1">
-                      <span className="text-3xl font-bold text-primary">{option.price}</span>
-                      <span className="text-muted-foreground">دينار</span>
+                    <div className="flex items-center gap-3">
+                      {option.oldPrice && (
+                        <div className="text-sm text-muted-foreground line-through">
+                          {option.oldPrice} <span>دينار</span>
+                        </div>
+                      )}
+                      <div className="flex items-baseline gap-1">
+                        <span className="text-3xl font-bold text-primary">{option.price}</span>
+                        <span className="text-muted-foreground">دينار</span>
+                      </div>
                     </div>
                   </div>
                 ))}

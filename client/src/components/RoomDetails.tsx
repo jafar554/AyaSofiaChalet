@@ -6,13 +6,13 @@ const details = [
     icon: Users,
     label: "الطاقة الاستيعابية",
     value: "15 شخص",
-    subtext: "حتى 25 شخص متاح"
+    subtext: "حتى 25 شخص (تسعيرة مختلفة)"
   },
   {
     icon: BedDouble,
     label: "عدد الغرف",
-    value: "3 غرف نوم",
-    subtext: "مريحة وواسعة"
+    value: "غرفتا نوم",
+    subtext: "توزيع: غرفة بسريرين مفردين وغرفة بسرير مزدوج"
   },
   {
     icon: Bath,
@@ -36,13 +36,8 @@ const rooms = [
   },
   {
     name: "الغرفة الثانية",
-    beds: "سريران مفردان",
-    description: "واسعة ومريحة"
-  },
-  {
-    name: "الغرفة الرئيسية",
-    beds: "سرير مزدوج كبير",
-    description: "مناسبة للعائلة"
+    beds: "سرير مزدوج",
+    description: "مناسبة للعرسان أو العائلة"
   }
 ];
 

@@ -46,7 +46,7 @@ export function Navbar() {
           >
             <Home className="h-6 w-6 text-primary" />
             <span className={`font-serif text-xl ${isScrolled ? "text-foreground" : "text-white"}`}>
-              آية صوفيا
+              آية صوفيا شاليه
             </span>
           </button>
 

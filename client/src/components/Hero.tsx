@@ -22,7 +22,7 @@ export function Hero() {
         </div>
         
         <h1 className="font-serif text-5xl md:text-7xl lg:text-8xl text-white mb-6 tracking-tight">
-          شاليه آية صوفيا
+          آية صوفيا شاليه
         </h1>
         
         <p className="text-xl md:text-2xl text-white/95 font-light leading-relaxed max-w-2xl mx-auto mb-4">
@@ -31,7 +31,7 @@ export function Hero() {
         
         <div className="flex items-center justify-center gap-2 text-white/80 mb-10">
           <MapPin className="h-5 w-5" />
-          <span className="text-lg">البحر الميت - الرامة</span>
+          <span className="text-lg">البحر الميت - الرامة • يبعد 30 دقيقة عن جسر ناعور</span>
         </div>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">

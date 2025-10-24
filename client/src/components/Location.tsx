@@ -3,7 +3,7 @@ import { MapPin, Navigation, Clock } from "lucide-react";
 
 export function Location() {
   return (
-    <section className="py-16 md:py-24 lg:py-32 px-6">
+    <section id="location" className="py-16 md:py-24 lg:py-32 px-6">
       <div className="max-w-7xl mx-auto">
         <h2 className="font-serif text-4xl md:text-5xl text-center mb-12 md:mb-16">
           الموقع

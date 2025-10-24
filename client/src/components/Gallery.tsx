@@ -45,7 +45,7 @@ export function Gallery() {
               معرض الصور
             </h2>
             <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-              استكشف مرافق الشاليه وتصميمه الداخلي الأنيق
+              صور توضيحية مؤقتة. سنضيف صور وفيديوهات حقيقية قريباً.
             </p>
           </div>
           
