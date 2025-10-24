@@ -10,7 +10,7 @@ export function Footer() {
         <div className="flex flex-col items-center justify-center gap-6">
           <div className="flex items-center gap-3">
             <Home className="h-7 w-7 text-primary" />
-            <span className="font-serif text-2xl">شاليه آية صوفيا</span>
+            <span className="font-serif text-2xl">آية صوفيا شاليه</span>
           </div>
           
           <p className="text-sm text-muted-foreground text-center max-w-md">
@@ -51,7 +51,7 @@ export function Footer() {
           </div>
 
           <div className="text-sm text-muted-foreground pt-6 border-t w-full text-center">
-            © {currentYear} شاليه آية صوفيا. جميع الحقوق محفوظة.
+            © {currentYear} آية صوفيا شاليه. جميع الحقوق محفوظة.
           </div>
         </div>
       </div>

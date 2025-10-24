@@ -30,7 +30,7 @@ const amenities = [
   {
     icon: Car,
     title: "موقف سيارات",
-    description: "يتسع لغاية 4 سيارات",
+    description: "موقف داخلي يتسع لغاية 4 سيارات",
     color: "text-gray-500"
   },
   {
